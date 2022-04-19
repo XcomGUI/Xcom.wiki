@@ -8,3 +8,7 @@ Once the bug is fixed and the new version is released, i will close the issue. T
 # How to report the issue?
 
 To report the issue, always include a screenshot, a reliable way to reproduce the issue, explain what you did, explain what is happened instead.
+
+[http://xcom.infora.hu/index.html](http://xcom.infora.hu/index.html)
+
+![](http://xcom.infora.hu/img/xcom1.png)
